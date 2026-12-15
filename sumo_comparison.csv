@@ -1,0 +1,3 @@
+Method,Average_Queue,Maximum_Queue,Completed_Trips
+Fixed Signal,7.838333333333333,20,306
+Q-Learning,7.485,19,298

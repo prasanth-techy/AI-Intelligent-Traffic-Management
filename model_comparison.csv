@@ -1,0 +1,4 @@
+,Average_Queue,Average_Throughput,Average_Overflow
+Fixed,10.6404,401.54,0.04
+Adaptive,4.2229,408.77,0.0
+Q-Learning,5.0508,408.24,0.11

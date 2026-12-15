@@ -1,0 +1,21 @@
+<routes>
+    <vType id="car" accel="2.6" decel="4.5"
+           length="5" maxSpeed="13.89" sigma="0.5"/>
+
+    <route id="NS" edges="NC CS"/>
+    <route id="SN" edges="SC CN"/>
+    <route id="EW" edges="EC CW"/>
+    <route id="WE" edges="WC CE"/>
+
+    <flow id="north" type="car" route="NS"
+          begin="0" end="600" vehsPerHour="700"/>
+
+    <flow id="south" type="car" route="SN"
+          begin="0" end="600" vehsPerHour="600"/>
+
+    <flow id="east" type="car" route="EW"
+          begin="0" end="600" vehsPerHour="400"/>
+
+    <flow id="west" type="car" route="WE"
+          begin="0" end="600" vehsPerHour="300"/>
+</routes>
