@@ -65,6 +65,19 @@ Run the application:
 
 Open http://localhost:8501 in your browser.
 
+### Required Model and Video Assets
+
+- `yolov8n.pt`: Pretrained YOLOv8 model available
+  from Ultralytics.
+- `traffic_output.mp4`: Processed traffic video
+  generated using the project notebook.
+
+Place these files in the project root directory
+before running the complete dashboard.
+
+The assets are excluded from this repository
+pending redistribution permission.
+
 ## Dashboard Screenshots
 
 ### 1. Traffic Monitoring
